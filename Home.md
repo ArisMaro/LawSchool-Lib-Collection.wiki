@@ -1,4 +1,5 @@
-Welcome to the LawSchool-Lib-Collection wiki!
+**Welcome to the Law School-Lib-Collection wiki!**
+
 The Law School of Tanzania Library is located at Plot No. 2005/2/1 off Sum Nujoma Road. The library has been in operations since the inception of the School in 2011 when the School moved to its Head Quarters.
 
 The library is an integral part of the academic programs which facilitates legal practical training, research, consultancy and community outreach functions of the  (LST).
