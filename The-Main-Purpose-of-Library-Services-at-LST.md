@@ -1,0 +1,3 @@
+**Purpose of the LST Library Services**
+
+The purpose of LST library is to build collections of relevant materials for both legal and professional knowledge that facilitate teaching, learning, research and consultancy in the country. It also set to facilitate access to reading materials in form of print and of on-line reference services.  It also facilitates research and practical learning. The Library in conjunction with the ICT department undertakes regular information literacy training for both academic staff and students on access of online resources.
