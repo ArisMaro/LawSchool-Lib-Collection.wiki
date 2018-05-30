@@ -2,12 +2,12 @@
 LST Library subscribe the following databases for its users:
 
 **Journal of the Acoustical Society of America**
+
 Access to all issues of Journals of the Acoustical Society of America (JASA) ISSN: 0001-4966. Since 1929 The Journal of the Acoustical Society of America has been the leading source of theoretical and experimental research results in the broad interdisciplinary study of sound. Subject coverage includes: linear and nonlinear acoustics; aeroacoustics, underwater sound and acoustical oceanography; ultrasonic and quantum acoustics; architectural and structural acoustics and vibration; speech, music and noise; psychology and physiology of hearing; engineering acoustics, transduction; bioacoustics, animal bioacoustics.
 http://scitation.aip.org/JASA
 
 **American Chemical Society **
 Access to the leading publisher of peer-reviewed research journals in chemical related sciences. 
-
 ACS Publications publishes nearly 50 journals for the world's largest and most influential scientific society, providing the worldwide scientific community with cutting-edge research from the most-cited, peer-reviewed publications in the chemical and related sciences.
 http://pubs.acs.org
 
